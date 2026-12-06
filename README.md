@@ -5,10 +5,7 @@
 ---
 
 ### About Me
-- Software Engineer & Computer Scientist
-- Desktop, Mobile, Embedded Systems & ML
-- Reverse engineering, OS internals & security enthusiast
-
+- MSc Student in Embedded Systems @ Uppsala University
 ---
 
 ### Connect with Me
